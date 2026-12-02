@@ -10,12 +10,13 @@ The notebook explores equipment sensor data and compares three unsupervised anom
 - One-Class SVM
 - Local Outlier Factor (LOF)
 
+#Note: For StreamLit Preview Run Overview.py file.
+
 ## Dataset
 
 CSV file used `equipment_anomaly_data.csv`.
 
 The data includes sensor readings such as temperature, pressure, vibration and humidity, along with equipment and location information. The `location` column is excluded from model training, and the `equipment` column is label-encoded.
-
 
 ## Project Workflow
 
